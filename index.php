@@ -7,7 +7,7 @@ $parsed = parse_url($_SERVER['REQUEST_URI']);
 //var_dump($parsed);
 $path = $parsed['path'];
 
-//útvonal választó
+//útvonal választó a
 switch ($path) {
     case $mappa . "/":
 
